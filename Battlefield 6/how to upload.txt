@@ -1,0 +1,3 @@
+PROFSAVEbf6mp_profile -> C:\Users\%user%\Documents\Battlefield 6\settings\steam
+
+user.cfg -> in local files
